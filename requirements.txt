@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+jupyter
+notebook
+plotly
+xgboost
+joblib
+statsmodels
+openpyxl
