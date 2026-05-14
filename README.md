@@ -235,4 +235,4 @@ This project is open-source and available under the MIT License.
 
 🌌 Final Note
 
-This project demonstrates a complete real-world Data Science pipeline — from raw data collection to predictive modeling and interactive analytics — using one of the most innovative aerospace datasets available today.
+This project demonstrates a complete real-world Data Science pipeline - from raw data collection to predictive modeling and interactive analytics - using one of the most innovative aerospace datasets available today.
